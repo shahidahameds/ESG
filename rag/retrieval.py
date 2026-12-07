@@ -1,6 +1,8 @@
 
+import os
 import re
 from functools import lru_cache
+from pathlib import Path
 from typing import Any
 
 import faiss
@@ -9,10 +11,27 @@ from rank_bm25 import BM25Okapi
 from sentence_transformers import SentenceTransformer
 
 
+# Model configuration
+MODEL_NAME = "sentence-transformers/all-MiniLM-L6-v2"
+LOCAL_MODEL_PATH = Path(__file__).resolve().parent.parent / "models" / "all-MiniLM-L6-v2"
+
+
 @lru_cache(maxsize=1)
 def load_embedding_model():
-    """Load the local Sentence Transformer model once."""
-    return SentenceTransformer("./models/all-MiniLM-L6-v2")
+    """
+    Load the local Sentence Transformer model if available.
+    Otherwise download it from Hugging Face.
+
+    The model is cached for reuse during the application session.
+    """
+
+    if LOCAL_MODEL_PATH.exists() and (LOCAL_MODEL_PATH / "config.json").exists():
+        print(f"Loading local embedding model: {LOCAL_MODEL_PATH}")
+        return SentenceTransformer(str(LOCAL_MODEL_PATH))
+
+    print(f"Local model not found. Downloading: {MODEL_NAME}")
+
+    return SentenceTransformer(MODEL_NAME)
 
 
 def tokenize(text: str) -> list[str]:
