@@ -1,0 +1,46 @@
+
+{
+  "dataset_type": "Previously Validated Demo Data",
+  "company": "Tata Consultancy Services",
+  "report": "TCS Annual Report 2025",
+  "reporting_period": "FY2024-25",
+  "review_status": "Needs Review",
+  "metrics": [
+    {
+      "metric": "Scope 1 emissions",
+      "value": 20494.8,
+      "unit": "tCO2e",
+      "source_page": 153
+    },
+    {
+      "metric": "Scope 2 emissions",
+      "value": 55599.0,
+      "unit": "tCO2e",
+      "source_page": 153
+    },
+    {
+      "metric": "Scope 3 emissions",
+      "value": 523810.0,
+      "unit": "tCO2e",
+      "source_page": 159
+    },
+    {
+      "metric": "Energy consumption",
+      "value": 1940926732,
+      "unit": "MJ",
+      "source_page": 151
+    },
+    {
+      "metric": "Water consumption",
+      "value": 2871784,
+      "unit": "KL",
+      "source_page": 152
+    },
+    {
+      "metric": "Recycled waste",
+      "value": 5408.7,
+      "unit": "MT",
+      "source_page": 156
+    }
+  ]
+}

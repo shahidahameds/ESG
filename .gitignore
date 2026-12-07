@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Model weights and caches
+models/
+*.pt
+*.pth
+*.onnx
+*.safetensors/
+
+# IDE
+.vscode/
+.idea/
+
+# Temporary files
+*.log
+.DS_Store
+Thumbs.db
+
+# Generated uploads and databases
+data/uploads/
+database/*.db
+*.sqlite
+*.sqlite3
+# Private and large documents
+*.pdf
+*.mp4
+
+# Windows metadata
+desktop.ini
+
+# Duplicate demo data
+/tcs_esg_demo.json
