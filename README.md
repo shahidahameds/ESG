@@ -1,5 +1,15 @@
 
 
+## 🚀 Live Application
+
+**Access the deployed ESG Sustainability Intelligence Platform:**
+
+🌐 [Launch ESG Sustainability Intelligence Platform](https://esg-sustainability-intelligence.streamlit.app/)
+
+The platform provides an interactive dashboard for ESG document analysis, metric extraction, hybrid RAG-based evidence retrieval, emissions calculations, compliance assessment, questionnaire assistance, and report generation.
+
+**Deployment:** Streamlit Community Cloud
+
 \# ESG Sustainability Intelligence Platform
 
 
